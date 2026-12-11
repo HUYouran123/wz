@@ -2,114 +2,244 @@
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HUYouran 的个人页</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HUYouran的小站</title>
+<meta name="description" content="HUYouran 的个人页。几个 Minecraft 便携版小站，和一点自己敲的零碎记录。">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#main">跳到正文</a>
+<div class="wrap" id="top">
 
-<div class="container">
+<header class="head">
+  <p class="eyebrow">🐙 <a href="https://github.com/HUYouran123">github.com/HUYouran123</a> <span class="sep">/</span> wz</p>
+  <h1>HUYouran</h1>
+  <p class="lead">站是自己搭的，更新不快，但一直在。</p>
+  <p class="meta">湖南 · 主要折腾 Minecraft 便携版 0.14 这一段 · 这页手写，没 JS · 改过几回</p>
 
-[关于] [站点] [仓库] [协作] [标签] [计数器] [联系]
-
-<header>
-<p class="eyebrow">一行行敲的，没用生成器，有几处对不齐，先这样</p>
-<h1>HUYouran</h1>
-<p class="subtitle">github.com/HUYouran123</p>
+  <nav class="toc" aria-label="页面目录">
+    <a href="#about">[关于]</a>
+    <a href="#sites">[站点]</a>
+    <a href="#scope">[分工]</a>
+    <a href="#repos">[仓库]</a>
+    <a href="#people">[协作]</a>
+    <a href="#stack">[怎么搭的]</a>
+    <a href="#words">[客户端]</a>
+    <a href="#tags">[标签]</a>
+    <a href="#bits">[杂项]</a>
+    <a href="#qa">[常被问到]</a>
+    <a href="#contact">[联系]</a>
+    <a href="#editing">[这页怎么改]</a>
+    <a href="#count">[计数]</a>
+  </nav>
 </header>
 
-<main>
+<main id="main">
+
+<p class="handnote">
+  这页的 HTML 和 CSS 都是一行行敲的。没用生成器，没套模板，也没抄哪个站。
+  样式写得随便，能看就行；有几处对不齐，先这样。
+</p>
+
+<p class="status">
+  三个站都还开着，没搬过家。核心站的开服包区暂时空着，等有人提交再审。
+  站上的台数、票数、浏览数一律去站上看，这页不写死。
+</p>
 
 <section id="about">
-<h2>01 关于</h2>
-<p>站是自己搭的，更新不快，但一直在。主要做 Minecraft 携带版 0.14 这一段的导航、收录和开服资料整理。</p>
-<p>不是官方，不运营任何被收录的服务器，不代收账号密码，也不代收涉及金钱的东西。收录只代表信息被登记，不代表推荐或认证。</p>
-<p>现在在做的三件事：</p>
-<ol>
-<li>把 mcpenav.top 的老导航页面慢慢整理，有些链接已经失效了，在一点点修</li>
-<li>收录站 mc.mcpenav.top 的日常审核，每天看几份提交</li>
-<li>核心站 pm.mcpenav.top 的版本矩阵和协议号口径，这块最费脑子</li>
-</ol>
-</section>
-
-<section id="counter">
-<h2>访客计数</h2>
-<p class="muted">每次打开页面数字 +1，纯图片计数器</p>
-<p class="counter-wrap">
-<img
-class="counter-img"
-src="https://count.himiku.com/@%E7%BD%91%E7%AB%99%E8%AE%A1%E6%95%B0%E5%99%A8?theme=booru-lewd&padding=7&offset=0&align=top&scale=2&pixelated=1&darkmode=auto"
-alt="访问计数器"
-width="320"
-loading="lazy"
->
-</p>
-<p class="muted">同名计数器会被别人猜到也命中，所以只当展示数字，不当严格访客统计。</p>
+  <h2><span class="num">01</span> 关于</h2>
+  <p>做导航、收录，还有开服资料。都是小站，没团队，也没排期。</p>
+  <p>不是官方，不运营任何被收录的服务器，不代收账号密码，也不代收涉及金钱的东西。收录只是把信息登记一下，不代表推荐。</p>
+  <p class="small">现在在做的三件事：</p>
+  <ol class="plain">
+    <li>收录站里那些版本标签，别让人把 <code>0.14.x</code> 当成 <code>0.14.3</code></li>
+    <li>核心站的开服包区空着，不放假条目充数</li>
+    <li>主站那份老导航留着，偶尔补个链接</li>
+  </ol>
 </section>
 
 <section id="sites">
-<h2>02 站点</h2>
+  <h2><span class="num">02</span> 在维护的站</h2>
 
-<div class="card">
-<span class="tag tag-nav">导航</span>
-<h3><a href="https://mcpenav.top/">mcpenav.top</a></h3>
-<p>最早的 MCPE 0.14 综合导航：服务器入口、原版 / 流量端 / Bingo 客户端下载、友情链接。</p>
-<p class="muted">Cloudflare Pages 托管，更新较慢，老页面，别拿它当收录站。</p>
-</div>
+  <ul class="sites">
+    <li>
+      <span class="tag">导航</span>
+      <a href="https://mcpenav.top/">mcpenav.top</a>
+      <p>最早的 MCPE 0.14 综合导航。服务器入口、原版 / 流量端 / Bingo 客户端下载、友情链接。Cloudflare Pages 托管，更新较慢。</p>
+      <span class="note">老页面，别拿它的数据当收录站的</span>
+    </li>
+    <li>
+      <span class="tag">收录</span>
+      <a href="https://mc.mcpenav.top/">mc.mcpenav.top</a>
+      <p>MCPEMAP，0.13～1.1，人工审核、免费收录。按版本 / 类型 / 状态 / 印象标签筛选。列表、排行、统计和在线数据以这里为准。</p>
+      <span class="note">同域名，前缀 mc</span>
+    </li>
+    <li>
+      <span class="tag">资料</span>
+      <a href="https://pm.mcpenav.top/">pm.mcpenav.top</a>
+      <p>0.14 便携版核心站。版本协议矩阵、服务端核心对照、配置字段、报错排查、运维手册、UDP 在线探测。开服包提交审核通过才出现。</p>
+      <span class="note">网站本身的 PHP 和 2016 年核心用的那个 PHP，不是一回事</span>
+    </li>
+  </ul>
+</section>
 
-<div class="card">
-<span class="tag tag-map">收录</span>
-<h3><a href="https://mc.mcpenav.top/">mc.mcpenav.top</a></h3>
-<p>MCPEMAP v2.0.0，0.13～1.1，人工审核、免费收录。按版本 / 类型 / 状态 / 印象标签筛选。</p>
-<p class="muted">列表、排行、统计与在线数据以本站为准。</p>
-</div>
-
-<div class="card">
-<span class="tag tag-doc">资料</span>
-<h3><a href="https://pm.mcpenav.top/">pm.mcpenav.top</a></h3>
-<p>0.14 便携版核心站：版本协议矩阵、服务端核心对照、配置字段、报错排查、运维手册、UDP 在线探测。</p>
-<p class="muted">开服包不预置演示条目，提交审核通过才出现。</p>
-</div>
-
-<p class="muted">找服 → mc.mcpenav.top ｜ 下客户端 → mcpenav.top ｜ 自己开服 → pm.mcpenav.top</p>
+<section id="scope">
+  <h2><span class="num">03</span> 分工和范围</h2>
+  <p>找服去 <code>mc.</code>，下客户端翻主站，自己开一台去 <code>pm.</code>。三个站内容不互相复制，也不共享后台。</p>
+  <table>
+    <tr><th>版本</th><td>0.13 ～ 1.1</td><td>携带版，基岩版前身。主线和向下、向上的包都按这个分组标</td></tr>
+    <tr><th>更老</th><td>0.11.x / 0.12.x / 0.13.x</td><td>向下那一组</td></tr>
+    <tr><th>主线</th><td>0.14.0 / 0.14.1 / 0.14.2 / 0.14.3 / 0.14.x</td><td>本站重点</td></tr>
+    <tr><th>更新</th><td>0.15.x / 0.16.x / 0.17.x / 1.0.x / 1.1.x</td><td>向上那一组</td></tr>
+  </table>
+  <p class="small"><code>0.14.x</code> 这种带 x 的是区间标签，不展开成具体小版本，也不给它推断协议号。协议号分两列：服务端最低支持版本和客户端正式版，不互相代换。</p>
 </section>
 
 <section id="repos">
-<h2>03 仓库</h2>
-<table>
-<tr><td><a href="https://github.com/FirgtZhong/mcpenav">FirgtZhong/mcpenav</a></td><td>主站源码，HTML / CSS / JS，简中 · 繁中 · English · Русский 四份 README</td></tr>
-<tr><td><a href="https://github.com/pm014/0.14-portable-cores">pm014/0.14-portable-cores</a></td><td>核心站源码，PHP 7.4 / 8.x + JSON 存储，无数据库</td></tr>
-<tr><td><a href="https://huyouran123.github.io/wz/">huyouran123.github.io/wz</a></td><td>这份个人简介的网页版，纯 HTML + CSS</td></tr>
-<tr><td><a href="https://github.com/HUYouran123">HUYouran123</a></td><td>个人主页，这段 README 就渲染在这里</td></tr>
-<tr><td><a href="https://github.com/xyc-launcher/Launcher">xyc-launcher/Launcher</a></td><td>184KB 极简 MC 启动器，P2P 局域网分发</td></tr>
-</table>
+  <h2><span class="num">04</span> 仓库和页面</h2>
+  <table>
+    <tr><th>主站源码</th><td><a href="https://github.com/FirgtZhong/mcpenav">FirgtZhong/mcpenav</a></td><td>HTML / CSS / JS，四份 README：简中 · 繁中 · English · Русский</td></tr>
+    <tr><th>核心站源码</th><td><a href="https://github.com/pm014/0.14-portable-cores">pm014/0.14-portable-cores</a></td><td>PHP + JSON 存储，无数据库、无 Composer</td></tr>
+    <tr><th>这一页</th><td><a href="https://github.com/HUYouran123/wz">HUYouran123/wz</a></td><td>就是你现在看的这个，纯 HTML + CSS</td></tr>
+    <tr><th>个人主页</th><td><a href="https://github.com/HUYouran123">github.com/HUYouran123</a></td><td>那段 README 讲的是同一批站，比这页短</td></tr>
+  </table>
+  <p class="small">收录站前台能切简体中文 / 繁體中文 / English / Русский，核心站目前只有深浅色切换。</p>
 </section>
 
-<section id="collab">
-<h2>04 协作</h2>
-<p><img src="https://github.com/FirgtZhong.png" width="18" align="top"> <a href="https://github.com/FirgtZhong">@FirgtZhong</a> — 域名提供与稳定性保障</p>
-<p><img src="https://github.com/ibukifuuko-arch.png" width="18" align="top"> <a href="https://github.com/ibukifuuko-arch">@ibukifuuko-arch</a> — 技术支持，不定时维护</p>
+<section id="people">
+  <h2><span class="num">05</span> 一起做的人</h2>
+  <ul class="people">
+    <li><img src="https://github.com/FirgtZhong.png" width="18" height="18" alt=""> <a href="https://github.com/FirgtZhong">@FirgtZhong</a> — 域名提供与稳定性保障</li>
+    <li><img src="https://github.com/ibukifuuko-arch.png" width="18" height="18" alt=""> <a href="https://github.com/ibukifuuko-arch">@ibukifuuko-arch</a> — 技术支持，不定时出现</li>
+  </ul>
+  <p class="small">头像直接取的 GitHub。页脚 © 写着「先写着」，没落到具体名字，先这样。</p>
+</section>
+
+<section id="stack">
+  <h2><span class="num">06</span> 站是怎么搭的</h2>
+  <ul class="plain">
+    <li>主站：纯静态，扔在 Cloudflare Pages，改完 push 一下就发</li>
+    <li>收录站和核心站：PHP + JSON 文件，跑在自己机器上。没上数据库，没引前端框架</li>
+    <li>这页：GitHub Pages。仓库名是 <code>wz</code>，所以地址带一层 <code>/wz/</code></li>
+    <li>全用相对路径，带不带那层都不掉样式。深浅色跟系统，没写切换按钮</li>
+    <li>没用构建步骤。除了上面两张头像和页脚那张计数图片，没引别的外部资源。clone 下来双击就能看</li>
+  </ul>
+  <p class="small">后台地址、配置里的真实值不放在这页。开服包按随机名加 <code>.bin</code> 存，走下载脚本给，上传目录禁执行，不自动解压也不代跑。</p>
+</section>
+
+<section id="words">
+  <h2><span class="num">07</span> 客户端那几个词</h2>
+  <table class="dict">
+    <tr><th>原版客户端</th><td>官方原版，最稳。没 WiFi 的时候可能联不进去</td></tr>
+    <tr><th>流量端</th><td>改版客户端，只用手机流量也能联机。有些服只收这类连接</td></tr>
+    <tr><th>Bingo Client</th><td>第三方 0.14 客户端，部分社区在用</td></tr>
+    <tr><th>离线认证</th><td>不用正版账号，随便起个名字就能进</td></tr>
+    <tr><th>正版认证</th><td>要登录微软 / Xbox 账号</td></tr>
+    <tr><th>地址:端口</th><td>冒号前是位置，冒号后是端口。便携版默认 19132，端口别漏</td></tr>
+  </table>
+
+  <h3>进服三步</h3>
+  <ol class="plain">
+    <li>在列表里挑一台，看清版本号和类型</li>
+    <li>点卡片上的复制，拿到形如 <code>example.com:19132</code> 的地址</li>
+    <li>打开对应版本客户端 → 服务器 → 添加服务器 → 粘进去</li>
+  </ol>
+
+  <h3>连不上，按这个顺序查</h3>
+  <ol class="plain">
+    <li>版本对不对，跨小版本常连不进去</li>
+    <li>客户端对不对，只收流量端的服，原版通常进不去</li>
+    <li>端口填没填，只填域名多半连不上</li>
+    <li>网络问题，没 WiFi 时原版常被挡，换流量端或换个网</li>
+  </ol>
+  <p class="small">这四条在指南页也是这个顺序，别跳着试。</p>
 </section>
 
 <section id="tags">
-<h2>05 标签</h2>
-<p class="tags">
-<span>Minecraft PE</span><span>MCPE 0.14</span><span>PHP</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Java</span><span>Cloudflare Pages</span><span>GitHub Pages</span><span>GitHub Actions</span><span>JSON 存储</span><span>UDP / RakNet</span><span>版本协议矩阵</span><span>服务器收录</span><span>静态站点</span><span>开源维护</span>
-</p>
-<p class="muted">标签是范围说明，不是技能认证</p>
+  <h2><span class="num">08</span> 标签</h2>
+  <p class="tags">
+    <span>Minecraft PE</span><span>MCPE 0.14</span><span>PHP</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Java</span><span>Cloudflare Pages</span><span>GitHub Pages</span><span>GitHub Actions</span><span>JSON 存储</span><span>UDP / RakNet</span><span>版本协议矩阵</span><span>服务器收录</span><span>静态站点</span><span>开源维护</span>
+  </p>
+  <p class="small">范围说明，不是技能认证。</p>
+</section>
+
+<section id="bits">
+  <h2><span class="num">09</span> 杂项</h2>
+
+  <h3>常翻的几个</h3>
+  <p class="small">不全是我的，也不代表推荐，就是书签里顺手抄几条：</p>
+  <ul class="links">
+    <li><a href="https://www.whitefantasy.cn/">白色幻想</a> — 原版生存养老服</li>
+    <li><a href="https://www.axe.ink/">生存斧 AXEDEV</a></li>
+    <li><a href="https://mineuse.com/">MineUse</a> — 俄语那边的皮肤和服务器站</li>
+    <li><a href="https://neal.fun/">neal.fun</a> — 跟 MC 没关系，就是好玩</li>
+  </ul>
+
+  <h3>最近动过</h3>
+  <ul class="log">
+    <li><code>加了客户端那几个词</code> — 老有人问流量端是什么</li>
+    <li><code>把进服三步抄回来</code> — 省得每次翻指南页</li>
+    <li><code>目录换成方括号</code> — 比圆点顺眼</li>
+    <li><code>去掉段落末尾的句号</code> — 看着干净点</li>
+    <li><code>协作名中间补了个空格</code> — 之前两个名字粘一块了</li>
+    <li><code>加了上面那段手写说明</code> — 免得有人问是不是套的模板</li>
+  </ul>
+
+  <h3>几个口径</h3>
+  <p class="small">在线状态来自 UDP / RakNet 的 Unconnected Ping，默认端口 19132，只反映探测那一刻，不以 TCP 连通性判在线。<code>0.14.x</code> 是区间标签。网站本身的 PHP 和 2016 年 0.14 核心用的定制 PHP 二进制不是一回事，别混。</p>
+
+  <h3>一句边界</h3>
+  <p class="small">收录信息由网友提交、人工核对，可能滞后，以服务器自己的公告为准。开服包是别人传的，自行查毒，本站不代跑。收录不代表推荐或认证。</p>
+</section>
+
+<section id="qa">
+  <h2><span class="num">10</span> 常被问到</h2>
+  <dl class="qa">
+    <dt>这是官方站吗</dt>
+    <dd>不是。跟 Mojang Studios / Microsoft 没关系，也不运营任何被收录的服务器。</dd>
+    <dt>收录要钱吗</dt>
+    <dd>不要。人工审核，免费，不承诺时限。</dd>
+    <dt>能帮我催审或者下架吗</dt>
+    <dd>进度去收录站的查询页看，改信息和申请下架发下面那个邮箱。这页不代办。</dd>
+    <dt>0.14.x 到底是哪一版</dt>
+    <dd>区间标签，站上没声明具体小版本，别替它猜。</dd>
+    <dt>防沉迷 / 实名那类问题</dt>
+    <dd>走腾讯客服官方渠道，看游戏里弹窗提示。这页不聊这个，也不给绕过去的办法。</dd>
+  </dl>
 </section>
 
 <section id="contact">
-<h2>06 联系</h2>
-<p>收录申请 / 修改信息 / 申请下架 → <a href="mailto:admin@hucx.cn">admin@hucx.cn</a></p>
-<p>技术支持 → <a href="mailto:ibuki_fuko@hucx.cn">ibuki_fuko@hucx.cn</a></p>
-<p class="muted">只做信息收录，不运营被收录的服务器，收录不代表推荐。台数、票数、在线数据一律去站上看，不写死。</p>
+  <h2><span class="num">11</span> 联系</h2>
+  <p>收录申请 / 改信息 / 申请下架 → <a href="mailto:admin@hucx.cn">admin@hucx.cn</a><br>
+  技术支持 → <a href="mailto:ibuki_fuko@hucx.cn">ibuki_fuko@hucx.cn</a></p>
+  <p class="small">其余事项不在这儿受理。群号、备案号、后台地址都不放这页。</p>
+</section>
+
+<section id="editing">
+  <h2><span class="num">12</span> 这页怎么改</h2>
+  <p>两个文件。<code>index.html</code> 放内容，<code>style.css</code> 放样式，颜色都收在开头那几个变量里。</p>
+  <ul class="plain">
+    <li>加一节：复制一段 <code>&lt;section id="..."&gt;</code>，编号接着往下排，顶部方括号目录补一行</li>
+    <li>加标签：往 <code>.tags</code> 里塞一个 <code>&lt;span&gt;</code>，样式会自动排</li>
+    <li>换颜色：只动 <code>:root</code> 和深色那块，别在正文里写死色值</li>
+    <li>推到 <code>main</code>，Actions 自动发，不用本地构建</li>
+  </ul>
+  <p class="small">别往里加收录台数、浏览数、票数，也别加后台地址、群号、备案号、赞助链接。卡片阴影、渐变光晕、悬浮动画、每段加粗、emoji 堆一排，都不加。不整齐的地方是刻意留的，别顺手抹平。</p>
 </section>
 
 </main>
 
-<footer>
-<p class="muted">Minecraft 为 Mojang Studios 商标，与 Mojang Studios / Microsoft 无关联</p>
+<footer id="count">
+  <hr>
+
+  <div class="counter">
+    <img src="https://count.himiku.com/@网站计数器?name=%E7%BD%91%E7%AB%99%E8%AE%A1%E6%95%B0%E5%99%A8&amp;theme=booru-lewd&amp;padding=7&amp;offset=0&amp;align=top&amp;scale=2&amp;pixelated=1&amp;darkmode=auto" alt="网站计数器" loading="lazy" decoding="async">
+    <p class="small">计数器是外部服务给的，页面自己没存东西。想再放大就把链接里的 scale 改成 3。</p>
+  </div>
+
+  <p>© 2025–2026 先写着 · 非官方，与 Mojang Studios / Microsoft 无关 · Minecraft 是他们的商标</p>
+  <p class="small">Rendered on GitHub Pages。但这一页是自己写的。 <a href="#top">回到顶部 ↑</a></p>
+  <p class="quote">慢慢来，把每一寸世界过成自己喜欢的样子。</p>
 </footer>
 
 </div>
